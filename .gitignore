@@ -1,0 +1,25 @@
+# Terraform providers and state — never commit
+**/.terraform/
+**/.terraform.lock.hcl
+**/terraform.tfstate
+**/terraform.tfstate.backup
+*.tfplan
+
+# Secret values
+**/terraform.tfvars
+
+# Large data files
+*.tsv
+*.csv
+data/
+
+# Python
+__pycache__/
+*.pyc
+
+# Docker
+*.tar
+
+# OS
+.DS_Store
+Thumbs.db

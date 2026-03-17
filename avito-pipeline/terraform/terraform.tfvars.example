@@ -1,0 +1,7 @@
+project_id         = "avito-gcp"
+region             = "us-central1"
+source_bucket_name = "avito-source-tsv"
+bq_dataset_id      = "avito_pipeline"
+bq_table_id        = "category_ads_count"
+pubsub_topic_id    = "avito-gold-events"
+docker_image       = "us-central1-docker.pkg.dev/YOUR_PROJECT/avito-repo/avito-transformer:latest"
